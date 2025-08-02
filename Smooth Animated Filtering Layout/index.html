@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smooth Animated Filtering Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="wrapper">
+            <div class="controls">
+                <button data-filter="*">Show All</button>
+                <button data-filter=".artistes">Artistes</button>
+                <button data-filter=".nature">Nature</button>
+                <button data-filter=".theater">Theater</button>
+            </div>
+        
+            <div class="grid">
+                <div class="grid-item artistes">
+                    <img src="images/img-1.jpg" alt="">
+                </div>
+                <div class="grid-item artistes">
+                    <img src="images/img-2.jpg" alt="">
+                </div>
+                <div class="grid-item nature">
+                    <img src="images/img-3.jpg" alt="">
+                </div>
+                <div class="grid-item nature">
+                    <img src="images/img-4.jpg" alt="">
+                </div>
+                <div class="grid-item nature">
+                    <img src="images/img-5.jpg" alt="">
+                </div>
+                <div class="grid-item theater">
+                    <img src="images/img-6.jpg" alt="">
+                </div>
+                <div class="grid-item theater">
+                    <img src="images/img-7.jpg" alt="">
+                </div>
+                <div class="grid-item theater">
+                    <img src="images/img-8.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
